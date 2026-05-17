@@ -8,7 +8,7 @@ public class C04_JsonObjesiOlusturma {
 
         /*
             {
-            "title":"Ahmet",
+            "title":"Elif",
             "body":"Merhaba",
             "userId":1
             }
@@ -16,14 +16,14 @@ public class C04_JsonObjesiOlusturma {
          */
 
         JSONObject obj1= new JSONObject();
-        obj1.put("title","Ahmet");
+        obj1.put("title","Elif");
         obj1.put("body","Merhaba");
         obj1.put("userId",1);
 
         System.out.println(obj1);
         /*
         {
-        "title":"Ahmet",
+        "title":"Elif",
         "body":"Merhaba",
         "userId":1
         }
